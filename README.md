@@ -1,5 +1,5 @@
-# nmaprojects-site-homepage-archive
-A static saved home page from archive.org
+# nmaprojects-site-static-backup
+A static exported version of the no-longer-live nma projects wordpress site.
 
-[View site](https://kccnma.github.io/nmaprojects-site-homepage-archive/)
+[View site](https://kccnma.github.io/nmaprojects-site-static-backup/)
 
